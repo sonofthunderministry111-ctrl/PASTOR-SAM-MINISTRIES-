@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#126b36">
+  <meta name="description" content="Pastor Sam Ministries — live worship, prayer, sermons and ministry updates.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+  <title>Pastor Sam Ministries</title>
+</head>
+<body>
+  <header class="topbar">
+    <img src="assets/ministry-logo.jpg" alt="Sons of Thunder Ministry logo" class="logo">
+    <div><strong>PASTOR SAM MINISTRIES</strong><small>Faith • Prayer • The Word</small></div>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">WELCOME</p>
+      <h1>Grow in faith. Stay connected.</h1>
+      <p>Join our services, send prayer requests and stay connected with Pastor Sam Ministries.</p>
+      <a class="button gold" href="#live">Watch live</a>
+    </section>
+
+    <section class="panel" id="live">
+      <h2>Watch us live</h2>
+      <p>Choose a platform when a service is live.</p>
+      <div class="actions">
+        <a class="button" href="#" data-link="youtube">YouTube Live</a>
+        <a class="button" href="#" data-link="facebook">Facebook Live</a>
+        <a class="button" href="#" data-link="tiktok">TikTok Live</a>
+      </div>
+      <p class="hint">The ministry administrator must add the official live links before these buttons can be used.</p>
+    </section>
+
+    <section class="tiles">
+      <a class="tile" href="#prayer"><span>🙏</span><strong>Prayer request</strong><small>Share a request with the ministry</small></a>
+      <a class="tile" href="#messages"><span>💬</span><strong>Message Pastor</strong><small>Contact the ministry privately</small></a>
+      <a class="tile" href="#sermons"><span>🎥</span><strong>Sermons</strong><small>Messages and teachings</small></a>
+      <a class="tile" href="#bible"><span>📖</span><strong>Bible</strong><small>Open an online Bible</small></a>
+      <a class="tile" href="#donate"><span>❤️</span><strong>Support</strong><small>Donation information</small></a>
+      <a class="tile" href="#updates"><span>🔔</span><strong>Announcements</strong><small>Ministry news and events</small></a>
+    </section>
+
+    <section class="panel" id="account">
+      <h2>Member access</h2>
+      <p>This starter preview shows the planned member sign-in area. Secure registration and login need to be connected to a trusted authentication service before real members use it.</p>
+      <div class="actions">
+        <button class="button" id="show-login">Log in</button>
+        <button class="button outline" id="show-register">Create account</button>
+      </div>
+      <form id="member-form" class="form hidden">
+        <label>Full name <input name="name" autocomplete="name" placeholder="Your full name"></label>
+        <label>Email <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" placeholder="Password" required></label>
+        <button class="button" type="submit">Continue (preview only)</button>
+        <p class="hint" id="form-note">Preview only: no account or password is saved or sent.</p>
+      </form>
+    </section>
+
+    <section class="panel" id="prayer">
+      <h2>Prayer request</h2>
+      <form class="form demo-form">
+        <label>Your name <input required placeholder="Your name"></label>
+        <label>Your request <textarea required rows="4" placeholder="How can we pray with you?"></textarea></label>
+        <button class="button" type="submit">Prepare request</button>
+        <p class="hint">Preview only: connect a secure private inbox before collecting real prayer requests.</p>
+      </form>
+    </section>
+
+    <section class="panel" id="messages">
+      <h2>Message Pastor Sam</h2>
+      <p>Members will be able to send private messages to the ministry inbox after secure member accounts and administrator access are configured.</p>
+    </section>
+    <section class="panel" id="sermons"><h2>Sermons</h2><p>Recorded messages will appear here after the ministry adds video links.</p></section>
+    <section class="panel" id="bible"><h2>Bible</h2><p><a href="https://www.bible.com/" target="_blank" rel="noopener">Open an online Bible</a></p></section>
+    <section class="panel" id="donate"><h2>Support the ministry</h2><p>Donation methods and verified ministry payment details can be added here.</p></section>
+    <section class="panel" id="updates"><h2>Announcements</h2><p>Ministry announcements and event dates will appear here.</p></section>
+  </main>
+  <footer>© <span id="year"></span> Pastor Sam Ministries</footer>
+  <script src="app.js"></script>
+</body>
+</html>
